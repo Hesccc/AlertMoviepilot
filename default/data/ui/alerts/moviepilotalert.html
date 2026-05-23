@@ -1,0 +1,48 @@
+<form class="form-horizontal form-complex">
+    <div class="control-group">
+        <label class="control-label" for="moviepilotalert_url">Url<span class="required">*</span></label>
+        <div class="controls">
+            <textarea name="action.moviepilotalert.param.url" id="moviepilotalert_url" style="height: 100px;"></textarea>
+			<span class="help-block">请输入接收告警数据的完整 HTTP/HTTPS URL 地址。请确保该地址在网络上是可达的。</span>
+        </div>
+    </div>
+
+    <div class="control-group">
+        <label class="control-label" for="moviepilotalert_domain">Internet Domain Name<span class="required">*</span></label>
+        <div class="controls">
+            <textarea name="action.moviepilotalert.param.domain" id="moviepilotalert_domain" style="height: 50px;"></textarea>
+			<span class="help-block">请输入访问 SIEM 的互联网域名。您也可以根据需要将其自定义修改为具体的 IP 地址。</span>
+		</div>
+    </div>
+    
+    <div class="control-group">
+        <label class="control-label" for="moviepilotalert_method">Method<span class="required">*</span></label>
+        <div class="controls">
+            <select name="action.moviepilotalert.param.method" id="moviepilotalert_method">
+                <option value="post">POST</option>
+                <option value="get">GET</option>
+            </select>
+			<span class="help-block">选择发送告警时使用的 HTTP 请求方法。通常默认为 POST。</span>
+        </div>
+    </div>
+    
+    <div class="control-group">
+        <label class="control-label" for="moviepilotalert_verify_ssl_certificate">Verify SSL Certificate <span
+                class="required">*</span> </label>
+        <div class="controls">
+            <select name="action.moviepilotalert.param.verify_ssl_certificate" id="moviepilotalert_verify_ssl_certificate">
+                <option value=1>True</option>
+                <option value=0>False</option>
+            </select>
+			<span class="help-block">是否验证 HTTPS 证书。如果您的服务器证书已过期或为自签名证书，请选择 False。</span>
+        </div>
+    </div>
+    <div class="control-group">
+        <label class="control-label" for="moviepilotalert_timeout">Timeout</label>
+        <div class="controls">
+            <input type="text" name="action.moviepilotalert.param.timeout" id="moviepilotalert_timeout" />
+            <span class="help-block">HTTP请求超时时间(秒)。如果为空, 则默认为30秒</span>
+        </div>
+    </div>
+
+</form>
